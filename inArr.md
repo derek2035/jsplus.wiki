@@ -23,16 +23,15 @@
 
 **`{reVal}`**
 
-是否返回匹配的数组值，默认为false，返回是否匹配。参数类型为`Array`，可选项
+是否返回匹配的数组值，默认为false，返回是否匹配。参数类型为`Boolean`，可选项
 
 
 ***
 
 ### 示例
 
-代码：`var arr1 = P.arr("1:8");
-
-var b = P.inArr(arr1,'$1==2');`
+代码：`var arr1 = P.arr("1:8"), 
+b = P.inArr(arr1,'$1==2');`
 
 结果：`b = true`
 
